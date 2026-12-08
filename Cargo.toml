@@ -1,0 +1,12 @@
+[package]
+name = "processx"
+version = "1.0.0"
+edition = "2021"
+authors = ["Mohammed Faisal Pasha <mohammedfaisalpasha@icloud.com>"]
+description = "ProcessX — Understand the Engine Behind Every Computer. Rust OS process scheduling, paging, synchronization, and deadlock simulator."
+license = "MIT"
+repository = "https://github.com/Mr-Faisal-0/ProcessX"
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
